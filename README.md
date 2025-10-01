@@ -53,6 +53,4 @@ Produtor (producer.py):
 Consumidor (consumer.py):
  [x] Received 'Hello Word'
 
-## Referência
-Este projeto segue o tutorial Hello World do RabbitMQ, adaptado para a disciplina:
-🔗 RabbitMQ Tutorials - Hello World (Python)
+
